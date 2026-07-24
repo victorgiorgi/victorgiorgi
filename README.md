@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Victor 👋
 
-<!--
-**victorgiorgi/victorgiorgi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Systems Engineering student at the Polytechnic University of Bucharest.
 
-Here are some ideas to get you started:
+## Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Computer Vision
+- Artificial Intelligence
+- Robotics
+
+## Tech Stack
+
+- C++
+- Python
+- Git
+- Linux
+
+## Currently
+
+🚧 Building practical engineering projects and looking for an internship.
+
+## 2025 Goals
+
+- Build a strong engineering portfolio
+- Learn OpenCV
+- Complete the ADAS Vision Toolkit project
