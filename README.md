@@ -19,7 +19,7 @@ I'm a Systems Engineering student at the Polytechnic University of Bucharest.
 
 🚧 Building practical engineering projects and looking for an internship.
 
-## 2025 Goals
+## 2026 Goals
 
 - Build a strong engineering portfolio
 - Learn OpenCV
